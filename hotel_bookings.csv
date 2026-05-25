@@ -1,0 +1,3 @@
+bookingId,guestName,guestEmail,guestPhone,roomNumber,checkIn,checkOut,guests,status,paid
+BK1001,Muhammad Abdullah,abdullah63@gmail.com,03167227680,206,2026-05-02,2026-05-03,3,CONFIRMED,true
+BK1002,Naeem Saqid,naeemsadiq@gmil.com,03294956410,101,2025-06-05,2026-06-05,3,CONFIRMED,false
